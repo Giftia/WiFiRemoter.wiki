@@ -1,1 +1,1 @@
-Welcome to the WiFiRemoter wiki!
+请跳转至[ReadME](https://github.com/Giftia/WiFiRemoter/wiki/ReadME)
